@@ -13,4 +13,5 @@ All routes prefixed with /api
 
 ## Leaderboard
 | Method | Route | Purpose |
+| -------------- | ----------- | --------------------- |
 | GET | /users/leaderboard | Retrieves the top 10 winners |
