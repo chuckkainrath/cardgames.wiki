@@ -1,6 +1,6 @@
 Welcome to the Blak-Jak wiki!
 
-[MVP Feature List]()
+[MVP Feature List](https://github.com/chuckkainrath/cardgames/wiki/MVP-Feature-List)
 
 [Database Schema](https://github.com/chuckkainrath/cardgames/wiki/Database-Schema)
 
