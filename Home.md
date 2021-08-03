@@ -6,7 +6,7 @@ Welcome to the Blak-Jak wiki!
 
 [Frontend Routes]()
 
-[API Routes]()
+[API Routes](https://github.com/chuckkainrath/cardgames/wiki/API-Routes)
 
 [Mock Up]()
 
