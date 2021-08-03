@@ -4,10 +4,8 @@ Welcome to the Blak-Jak wiki!
 
 [Database Schema](https://github.com/chuckkainrath/cardgames/wiki/Database-Schema)
 
-[Frontend Routes]()
+[Frontend Routes](https://github.com/chuckkainrath/cardgames/wiki/Frontend-Routes)
 
 [API Routes](https://github.com/chuckkainrath/cardgames/wiki/API-Routes)
-
-[Mock Up]()
 
 [User Stories]()
